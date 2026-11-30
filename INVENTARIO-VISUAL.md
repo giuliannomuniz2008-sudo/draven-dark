@@ -194,3 +194,9 @@ As 98 posições narrativas originais foram verificadas individualmente em taman
 - A imagem anteriormente descrita como tendo três braços não foi identificada com segurança. Foram revistas as candidatas de interação/estações já citadas nos registros e as cenas adicionais de XII–XVI com várias mãos visíveis; nenhuma apresentou três braços de forma inequívoca. Sem a captura original com indicação de página ou sem um identificador mais específico, não atribuo o defeito a uma imagem por suposição.
 - A abundância de água e vegetação nas cenas urbanas de VI–VII pode representar abastecimento local, canais ou áreas geridas; não há base visual suficiente para reclassificar como contradição do cânone.
 - Nenhum teste do leitor ou publicação foi executado nesta etapa: não houve alteração de imagem ou código. O inventário registra a inspeção visual, não validação de regressão do site.
+
+### Conferência para a entrega narrativa
+
+Foram conferidas 16 ilustrações dos capítulos XI, XII e XV em folhas de contato, com ampliação das cenas de anotações na estação (XI) e de leitura do boletim (XV). As artes mostram observação técnica, abordagem e afastamento, e consulta ao boletim, na sequência da narrativa revisada. Em DD-C15-03, o tronco oculta parte do braço que ergue o papel. Não é possível acompanhar toda a ligação até o ombro. Nenhum novo defeito anatômico foi confirmado e nenhum arquivo de imagem foi modificado.
+
+KUR-12-01 continua inconclusiva devido à oclusão. A imagem descrita como tendo três braços segue sem identificação segura. DD-C17-01, DD-C17-02 e DD-C17-03 conservam as divergências de tatuagem já documentadas. As ilustrações ficam como pendência estética, pois não houve uma edição localizada validada em relação à referência protegida.
